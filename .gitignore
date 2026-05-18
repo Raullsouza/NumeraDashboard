@@ -1,0 +1,16 @@
+# dotnet
+**/bin/
+**/obj/
+
+# node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# editor
+.vs/
+.vscode/
+.idea/
+
+# logs
+*.log
