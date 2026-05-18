@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
+using Numera.Dashboard.Api.Interfaces;
 using Numera.Dashboard.Api.Models;
-using Numera.Dashboard.Api.Services;
 
 namespace Numera.Dashboard.Api.Controllers;
 
@@ -35,7 +35,10 @@ public sealed class DashboardController(IDashboardService service) : ControllerB
 
         if (toValue < fromValue)
         {
-            return BadRequest(new { error = "'para' deve ser maior ou igual ao 'de'."});
+            return ValidationProblem(new ValidationProblemDetails(new Dictionary<string, string[]>
+            {
+                ["to"] = ["'para' deve ser maior ou igual ao 'de'."],
+            }));
         }
 
         var query = new DashboardQuery(clientId, companyId, userId, fromValue, toValue);

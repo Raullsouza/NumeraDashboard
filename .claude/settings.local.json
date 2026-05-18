@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:UsersRaullsouzaDocumentsNumeraDashboard *)",
+      "Skill(superpowers:using-superpowers)",
+      "Bash(where dotnet *)",
+      "Bash(dotnet *)",
+      "PowerShell(dotnet new xunit *)",
+      "PowerShell(dotnet add *)",
+      "PowerShell(dotnet build *)",
+      "PowerShell(dotnet test *)"
+    ]
+  }
+}

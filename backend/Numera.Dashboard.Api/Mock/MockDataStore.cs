@@ -1,3 +1,4 @@
+using Numera.Dashboard.Api.Interfaces;
 using Numera.Dashboard.Api.Models;
 
 namespace Numera.Dashboard.Api.Mock;
@@ -103,12 +104,4 @@ public sealed class MockDataStore : IDataStore
     public IReadOnlyList<Company> Companies => _companies;
     public IReadOnlyList<User> Users => _users;
     public IReadOnlyList<Session> Sessions => _sessions;
-}
-
-public interface IDataStore
-{
-    IReadOnlyList<Client> Clients { get; }
-    IReadOnlyList<Company> Companies { get; }
-    IReadOnlyList<User> Users { get; }
-    IReadOnlyList<Session> Sessions { get; }
 }

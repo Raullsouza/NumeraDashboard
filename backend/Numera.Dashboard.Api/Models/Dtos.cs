@@ -1,9 +1,7 @@
 namespace Numera.Dashboard.Api.Models;
 
 public sealed record ClientDto(Guid Id, string Name);
-
 public sealed record CompanyDto(Guid Id, Guid ClientId, string Name);
-
 public sealed record UserDto(Guid Id, Guid CompanyId, string Name, string Email);
 
 public sealed record KpiSummaryDto(
@@ -34,7 +32,7 @@ public sealed record UserDetailDto(
 public sealed record DailyUsagePointDto(DateOnly Date, Dictionary<string, int> SecondsByUser);
 
 public sealed record MachineVsHumanDto(
-    int EntriesProcessed,
+    long EntriesProcessed,
     decimal HumanEquivalentHours,
     decimal SavingsTotal,
     List<UserBarDto> UsersByTime);

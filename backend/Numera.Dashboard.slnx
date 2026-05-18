@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Numera.Dashboard.Api/Numera.Dashboard.Api.csproj" />
+  <Project Path="Numera.Dashboard.Api.Tests/Numera.Dashboard.Api.Tests.csproj" />
 </Solution>
