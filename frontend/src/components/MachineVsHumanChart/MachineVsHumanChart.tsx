@@ -7,8 +7,9 @@ import {
   XAxis,
   YAxis,
 } from 'recharts'
-import type { MachineVsHuman } from '../types'
-import { formatBRL, formatHoursMinutes, formatInt } from '../format'
+import type { MachineVsHuman } from '../../types'
+import { formatBRL, formatHoursMinutes, formatInt } from '../../format'
+import './MachineVsHumanChart.css'
 
 type Props = { data: MachineVsHuman }
 

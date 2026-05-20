@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
-import { api } from '../api'
-import type { Client, Company, Filters, User } from '../types'
+import { api } from '../../api'
+import type { Client, Company, Filters, User } from '../../types'
+import './FiltersBar.css'
 
 type Props = {
   value: Filters

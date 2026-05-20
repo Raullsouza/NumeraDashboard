@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
-import type { Kpis, SavingsGranularity } from '../types'
-import { formatBRL, formatHoursMinutes, formatInt } from '../format'
+import type { Kpis, SavingsGranularity } from '../../types'
+import { formatBRL, formatHoursMinutes, formatInt } from '../../format'
+import './KpiCards.css'
 
 type Props = {
   kpis: Kpis

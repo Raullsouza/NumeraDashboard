@@ -1,0 +1,32 @@
+.error-boundary {
+  max-width: 480px;
+  margin: 80px auto;
+  padding: 24px;
+  text-align: center;
+  border: 1px solid var(--danger, #b91c1c);
+  background: var(--danger-50, rgba(220, 38, 38, 0.08));
+  color: var(--danger, #b91c1c);
+  border-radius: 12px;
+}
+
+.error-boundary h1 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.error-boundary p {
+  margin: 0 0 16px;
+  color: var(--text-muted);
+  font-size: 13px;
+  word-break: break-word;
+}
+
+.error-boundary button {
+  padding: 8px 16px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}

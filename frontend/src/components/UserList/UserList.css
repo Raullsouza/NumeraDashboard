@@ -1,0 +1,76 @@
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 720px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.user-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--surface);
+}
+
+.user-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.user-name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.user-last-login {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.badge {
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.badge-active {
+  background: var(--success-50);
+  color: var(--success);
+}
+
+.badge-inactive {
+  background: var(--danger-50);
+  color: var(--danger);
+}
+
+.user-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.user-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-metric-label {
+  color: var(--text-faint);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.user-metric-value {
+  font-weight: 600;
+  font-size: 13px;
+}

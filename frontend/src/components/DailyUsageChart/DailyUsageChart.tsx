@@ -9,8 +9,9 @@ import {
   XAxis,
   YAxis,
 } from 'recharts'
-import type { DailyUsagePoint, UserDetail } from '../types'
-import { formatHoursMinutes, shortDay } from '../format'
+import type { DailyUsagePoint, UserDetail } from '../../types'
+import { formatHoursMinutes, shortDay } from '../../format'
+import './DailyUsageChart.css'
 
 const PALETTE = ['#f97316', '#3b82f6', '#10b981', '#8b5cf6', '#ef4444', '#eab308', '#06b6d4', '#a855f7']
 

@@ -1,5 +1,6 @@
-import type { UserDetail } from '../types'
-import { formatDateBr, formatHoursMinutes, formatInt } from '../format'
+import type { UserDetail } from '../../types'
+import { formatDateBr, formatHoursMinutes, formatInt } from '../../format'
+import './UserList.css'
 
 type Props = {
   users: UserDetail[]

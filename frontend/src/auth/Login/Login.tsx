@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { FormEvent } from 'react'
-import { useAuth } from './AuthContext'
+import { useAuth } from '../AuthContext'
+import './Login.css'
 
 export function Login() {
   const { login } = useAuth()
