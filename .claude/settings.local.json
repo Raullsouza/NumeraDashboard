@@ -8,7 +8,15 @@
       "PowerShell(dotnet new xunit *)",
       "PowerShell(dotnet add *)",
       "PowerShell(dotnet build *)",
-      "PowerShell(dotnet test *)"
+      "PowerShell(dotnet test *)",
+      "Skill(superpowers:brainstorming)",
+      "Bash(dir C:\\\\Users\\\\Raullsouza\\\\Documents\\\\NumeraDashboard *)",
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "mcp__plugin_context7_context7__query-docs",
+      "Bash(git add *)",
+      "Bash(git reset *)",
+      "Skill(superpowers:writing-plans)",
+      "Bash(npm run *)"
     ]
   }
 }

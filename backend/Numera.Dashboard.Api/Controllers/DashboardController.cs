@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Numera.Dashboard.Api.Interfaces;
 using Numera.Dashboard.Api.Models;
@@ -5,6 +6,7 @@ using Numera.Dashboard.Api.Models;
 namespace Numera.Dashboard.Api.Controllers;
 
 [ApiController]
+[Authorize]
 [Route("api/[controller]")]
 public sealed class DashboardController(IDashboardService service) : ControllerBase
 {

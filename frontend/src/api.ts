@@ -1,10 +1,17 @@
+import { dispatchUnauthorized, getStoredToken } from './auth/AuthContext'
 import type { Client, Company, DashboardResponse, Filters, User } from './types'
 
 const API_BASE = import.meta.env.VITE_API_BASE ?? ''
 
 async function request<T>(path: string): Promise<T> {
   const url = `${API_BASE}${path}`
-  const res = await fetch(url)
+  const token = getStoredToken()
+  const headers: HeadersInit = token ? { Authorization: `Bearer ${token}` } : {}
+  const res = await fetch(url, { headers })
+  if (res.status === 401) {
+    dispatchUnauthorized()
+    throw new Error('Sessão expirada — faça login novamente.')
+  }
   if (!res.ok) {
     throw new Error(`API ${res.status} ${res.statusText} on ${url}`)
   }

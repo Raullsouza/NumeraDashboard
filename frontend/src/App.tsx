@@ -8,15 +8,18 @@ import { UserList } from './components/UserList'
 import { DailyUsageChart } from './components/DailyUsageChart'
 import { MachineVsHumanChart } from './components/MachineVsHumanChart'
 import { useDashboard } from './hooks/useDashboard'
+import { RequireAuth } from './auth/RequireAuth'
+import { useAuth } from './auth/AuthContext'
 
 const initialFilters: Filters = {
   from: isoDaysAgo(10),
   to: isoToday(),
 }
 
-function App() {
+function Dashboard() {
   const [filters, setFilters] = useState<Filters>(initialFilters)
   const { data, loading, error } = useDashboard(filters)
+  const { logout } = useAuth()
 
   const totalUsers = data?.users.length ?? 0
   const granularity: SavingsGranularity = data?.period.savingsGranularity ?? 'month'
@@ -41,6 +44,9 @@ function App() {
           <div className="brand">
             <span className="brand-dot" />
             <span>AI Númera</span>
+            <button type="button" className="logout-link" onClick={logout}>
+              Sair
+            </button>
           </div>
         </header>
 
@@ -89,6 +95,14 @@ function App() {
         )}
       </div>
     </div>
+  )
+}
+
+function App() {
+  return (
+    <RequireAuth>
+      <Dashboard />
+    </RequireAuth>
   )
 }
 

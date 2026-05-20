@@ -57,3 +57,6 @@ public sealed record PeriodGranularityDto(
     DateOnly From,
     DateOnly To,
     SavingsGranularity SavingsGranularity);
+
+public sealed record LoginRequestDto(string Username, string Password);
+public sealed record LoginResponseDto(string Token, DateTimeOffset ExpiresAt);
